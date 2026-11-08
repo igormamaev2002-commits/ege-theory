@@ -1508,6 +1508,52 @@
 body.ee-editing .theory-content:not(#main) .container[contenteditable=true]{outline:2px dashed var(--accent-border);outline-offset:5px}body.ee-has-panel .main{padding-bottom:190px}
 @media(max-width:700px){.ee-panel{max-height:55vh;overflow:auto}.ee-toast{bottom:220px}}
 
+
+    /* ===== ДОРАБОТКА РАСПОЛОЖЕНИЯ ОСНОВНОГО БЛОКА И САЙДБАРА ===== */
+
+    /* На широких экранах основной блок занимает всё доступное пространство
+       справа от меню — без искусственного ограничения max-width. */
+    @media (min-width: 901px) {
+        .main {
+            margin-left: 300px;
+            margin-right: 0;
+            width: calc(100% - 300px);
+            max-width: none;
+        }
+
+        body.sidebar-collapsed .main {
+            margin-left: 0;
+            margin-right: 0;
+            width: 100%;
+            max-width: none;
+        }
+    }
+
+    /* Полные названия тем в боковом меню: переносим текст на несколько строк,
+       вместо обрезания многоточием. */
+    .menu-row {
+        align-items: flex-start;
+    }
+
+    .menu-row .menu-main-link {
+        align-self: stretch;
+        overflow: visible;
+        white-space: normal;
+    }
+
+    .menu-row .menu-main-title,
+    .menu-row .menu-main-sub {
+        white-space: normal;
+        overflow: visible;
+        text-overflow: clip;
+        overflow-wrap: anywhere;
+        word-break: normal;
+    }
+
+    .menu-row .menu-prac-btn {
+        margin-top: 2px;
+    }
+
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script></head>
 <body class="">
@@ -1526,200 +1572,200 @@ body.ee-editing .theory-content:not(#main) .container[contenteditable=true]{outl
     <nav class="sidebar">
         <h2>📘 <span>ЕГЭ</span> Русский</h2>
         <ul class="menu-list" id="menuList"><li><a class="" data-target="main">🏠 Главная (Все темы)</a></li><li class="menu-group-header">Работа с микротекстом (1–3)</li>
-                            <li class="menu-row" data-search="задание 1 средства связи предложений в тексте">
+                            <li class="menu-row" data-search="задание 1 средства связи предложений в тексте" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie1" title="Задание 1. Средства связи предложений в тексте">
                                     <span class="menu-main-title">Задание 1</span>
                                     <span class="menu-main-sub">Средства связи предложений в тексте</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie1-practice" title="Практика к заданию 1">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 2 определение лексического значения слова">
+                            <li class="menu-row" data-search="задание 2 определение лексического значения слова" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie2" title="Задание 2. Определение лексического значения слова">
                                     <span class="menu-main-title">Задание 2</span>
                                     <span class="menu-main-sub">Определение лексического значения слова</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie2-practice" title="Практика к заданию 2">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 3 стилистический анализ текстов">
+                            <li class="menu-row" data-search="задание 3 стилистический анализ текстов" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie3" title="Задание 3. Стилистический анализ текстов">
                                     <span class="menu-main-title">Задание 3</span>
                                     <span class="menu-main-sub">Стилистический анализ текстов</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie3-practice" title="Практика к заданию 3">✍️ Прак.</a>
                             </li><li class="menu-group-header">Языковые нормы (4–8)</li>
-                            <li class="menu-row" data-search="задание 4 орфоэпические нормы (постановка ударения)">
+                            <li class="menu-row" data-search="задание 4 орфоэпические нормы (постановка ударения)" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie4" title="Задание 4. Орфоэпические нормы (постановка ударения)">
                                     <span class="menu-main-title">Задание 4</span>
                                     <span class="menu-main-sub">Орфоэпические нормы (постановка ударения)</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie4-practice" title="Практика к заданию 4">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 5 употребление паронимов">
+                            <li class="menu-row" data-search="задание 5 употребление паронимов" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie5" title="Задание 5. Употребление паронимов">
                                     <span class="menu-main-title">Задание 5</span>
                                     <span class="menu-main-sub">Употребление паронимов</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie5-practice" title="Практика к заданию 5">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 6 лексические нормы">
+                            <li class="menu-row" data-search="задание 6 лексические нормы" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie6" title="Задание 6. Лексические нормы">
                                     <span class="menu-main-title">Задание 6</span>
                                     <span class="menu-main-sub">Лексические нормы</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie6-practice" title="Практика к заданию 6">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 7 морфологические нормы (образование форм слова)">
+                            <li class="menu-row" data-search="задание 7 морфологические нормы (образование форм слова)" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie7" title="Задание 7. Морфологические нормы (образование форм слова)">
                                     <span class="menu-main-title">Задание 7</span>
                                     <span class="menu-main-sub">Морфологические нормы (образование форм слова)</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie7-practice" title="Практика к заданию 7">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 8 грамматические нормы (синтаксические ошибки)">
+                            <li class="menu-row" data-search="задание 8 грамматические нормы (синтаксические ошибки)" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie8" title="Задание 8. Грамматические нормы (синтаксические ошибки)">
                                     <span class="menu-main-title">Задание 8</span>
                                     <span class="menu-main-sub">Грамматические нормы (синтаксические ошибки)</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie8-practice" title="Практика к заданию 8">✍️ Прак.</a>
                             </li><li class="menu-group-header">Орфография (9–15)</li>
-                            <li class="menu-row" data-search="задание 9 правописание корней">
+                            <li class="menu-row" data-search="задание 9 правописание корней" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie9" title="Задание 9. Правописание корней">
                                     <span class="menu-main-title">Задание 9</span>
                                     <span class="menu-main-sub">Правописание корней</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie9-practice" title="Практика к заданию 9">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 10 правописание приставок">
+                            <li class="menu-row" data-search="задание 10 правописание приставок" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie10" title="Задание 10. Правописание приставок">
                                     <span class="menu-main-title">Задание 10</span>
                                     <span class="menu-main-sub">Правописание приставок</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie10-practice" title="Практика к заданию 10">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 11 правописание суффиксов (кроме -н-/-нн-)">
+                            <li class="menu-row" data-search="задание 11 правописание суффиксов (кроме -н-/-нн-)" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie11" title="Задание 11. Правописание суффиксов (кроме -Н-/-НН-)">
                                     <span class="menu-main-title">Задание 11</span>
                                     <span class="menu-main-sub">Правописание суффиксов (кроме -Н-/-НН-)</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie11-practice" title="Практика к заданию 11">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 12 правописание личных окончаний глаголов и суффиксов причастий">
+                            <li class="menu-row" data-search="задание 12 правописание личных окончаний глаголов и суффиксов причастий" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie12" title="Задание 12. Правописание личных окончаний глаголов и суффиксов причастий">
                                     <span class="menu-main-title">Задание 12</span>
                                     <span class="menu-main-sub">Правописание личных окончаний глаголов и суффиксов причастий</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie12-practice" title="Практика к заданию 12">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 13 правописание не и ни">
+                            <li class="menu-row" data-search="задание 13 правописание не и ни" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie13" title="Задание 13. Правописание НЕ и НИ">
                                     <span class="menu-main-title">Задание 13</span>
                                     <span class="menu-main-sub">Правописание НЕ и НИ</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie13-practice" title="Практика к заданию 13">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 14 слитное, раздельное, дефисное написание слов">
+                            <li class="menu-row" data-search="задание 14 слитное, раздельное, дефисное написание слов" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie14" title="Задание 14. Слитное, раздельное, дефисное написание слов">
                                     <span class="menu-main-title">Задание 14</span>
                                     <span class="menu-main-sub">Слитное, раздельное, дефисное написание слов</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie14-practice" title="Практика к заданию 14">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 15 правописание -н- и -нн- в суффиксах">
-                                <a class="menu-main-link active" data-target="zadanie15" title="Задание 15. Правописание -Н- и -НН- в суффиксах">
+                            <li class="menu-row" data-search="задание 15 правописание -н- и -нн- в суффиксах" style="display: flex;">
+                                <a class="menu-main-link" data-target="zadanie15" title="Задание 15. Правописание -Н- и -НН- в суффиксах">
                                     <span class="menu-main-title">Задание 15</span>
                                     <span class="menu-main-sub">Правописание -Н- и -НН- в суффиксах</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie15-practice" title="Практика к заданию 15">✍️ Прак.</a>
                             </li><li class="menu-group-header">Пунктуация (16–21)</li>
-                            <li class="menu-row" data-search="задание 16 пунктуация в ссп и в предложении с однородными членами">
+                            <li class="menu-row" data-search="задание 16 пунктуация в ссп и в предложении с однородными членами" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie16" title="Задание 16. Пунктуация в ССП и в предложении с однородными членами">
                                     <span class="menu-main-title">Задание 16</span>
                                     <span class="menu-main-sub">Пунктуация в ССП и в предложении с однородными членами</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie16-practice" title="Практика к заданию 16">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 17 знаки препинания в предложениях с обособленными членами">
+                            <li class="menu-row" data-search="задание 17 знаки препинания в предложениях с обособленными членами" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie17" title="Задание 17. Знаки препинания в предложениях с обособленными членами">
                                     <span class="menu-main-title">Задание 17</span>
                                     <span class="menu-main-sub">Знаки препинания в предложениях с обособленными членами</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie17-practice" title="Практика к заданию 17">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 18 знаки препинания при словах и конструкциях, не связанных с членами предложения">
+                            <li class="menu-row" data-search="задание 18 знаки препинания при словах и конструкциях, не связанных с членами предложения" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie18" title="Задание 18. Знаки препинания при словах и конструкциях, не связанных с членами предложения">
                                     <span class="menu-main-title">Задание 18</span>
                                     <span class="menu-main-sub">Знаки препинания при словах и конструкциях, не связанных с членами предложения</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie18-practice" title="Практика к заданию 18">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 19 знаки препинания в сложноподчинённом предложении (спп)">
+                            <li class="menu-row" data-search="задание 19 знаки препинания в сложноподчинённом предложении (спп)" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie19" title="Задание 19. Знаки препинания в сложноподчинённом предложении (СПП)">
                                     <span class="menu-main-title">Задание 19</span>
                                     <span class="menu-main-sub">Знаки препинания в сложноподчинённом предложении (СПП)</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie19-practice" title="Практика к заданию 19">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 20 запятые в сложных предложениях с сочинительной и подчинительной связью">
+                            <li class="menu-row" data-search="задание 20 запятые в сложных предложениях с сочинительной и подчинительной связью" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie20" title="Задание 20. Запятые в сложных предложениях с сочинительной и подчинительной связью">
                                     <span class="menu-main-title">Задание 20</span>
                                     <span class="menu-main-sub">Запятые в сложных предложениях с сочинительной и подчинительной связью</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie20-practice" title="Практика к заданию 20">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 21 пунктуационный анализ">
+                            <li class="menu-row" data-search="задание 21 пунктуационный анализ" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie21" title="Задание 21. Пунктуационный анализ">
                                     <span class="menu-main-title">Задание 21</span>
                                     <span class="menu-main-sub">Пунктуационный анализ</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie21-practice" title="Практика к заданию 21">✍️ Прак.</a>
                             </li><li class="menu-group-header">Анализ текста (22–26)</li>
-                            <li class="menu-row" data-search="задание 22 средства выразительности">
+                            <li class="menu-row" data-search="задание 22 средства выразительности" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie22" title="Задание 22. Средства выразительности">
                                     <span class="menu-main-title">Задание 22</span>
                                     <span class="menu-main-sub">Средства выразительности</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie22-practice" title="Практика к заданию 22">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 23 смысловая и композиционная целостность текста">
+                            <li class="menu-row" data-search="задание 23 смысловая и композиционная целостность текста" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie23" title="Задание 23. Смысловая и композиционная целостность текста">
                                     <span class="menu-main-title">Задание 23</span>
                                     <span class="menu-main-sub">Смысловая и композиционная целостность текста</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie23-practice" title="Практика к заданию 23">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 24 функционально-смысловые типы речи">
+                            <li class="menu-row" data-search="задание 24 функционально-смысловые типы речи" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie24" title="Задание 24. Функционально-смысловые типы речи">
                                     <span class="menu-main-title">Задание 24</span>
                                     <span class="menu-main-sub">Функционально-смысловые типы речи</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie24-practice" title="Практика к заданию 24">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 25 лексическое значение слова (синонимы, антонимы, фразеологизмы)">
+                            <li class="menu-row" data-search="задание 25 лексическое значение слова (синонимы, антонимы, фразеологизмы)" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie25" title="Задание 25. Лексическое значение слова (синонимы, антонимы, фразеологизмы)">
                                     <span class="menu-main-title">Задание 25</span>
                                     <span class="menu-main-sub">Лексическое значение слова (синонимы, антонимы, фразеологизмы)</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie25-practice" title="Практика к заданию 25">✍️ Прак.</a>
                             </li>
-                            <li class="menu-row" data-search="задание 26 логико-смысловые отношения между предложениями">
+                            <li class="menu-row" data-search="задание 26 логико-смысловые отношения между предложениями" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie26" title="Задание 26. Логико-смысловые отношения между предложениями">
                                     <span class="menu-main-title">Задание 26</span>
                                     <span class="menu-main-sub">Логико-смысловые отношения между предложениями</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie26-practice" title="Практика к заданию 26">✍️ Прак.</a>
                             </li><li class="menu-group-header">Сочинение ЕГЭ (27)</li>
-                            <li class="menu-row" data-search="задание 27 сочинение критерии">
-                                <a class="menu-main-link" data-target="zadanie27">
+                            <li class="menu-row" data-search="задание 27 сочинение критерии" style="display: flex;">
+                                <a class="menu-main-link active" data-target="zadanie27">
                                     <span class="menu-main-title">Задание 27 (Критерии)</span>
                                     <span class="menu-main-sub">Критерии оценивания К1–К10</span>
                                 </a>
                             </li>
-                            <li class="menu-row" data-search="задание 27 структура сочинения">
+                            <li class="menu-row" data-search="задание 27 структура сочинения" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie27-structure">
                                     <span class="menu-main-title">└ Структура сочинения</span>
                                 </a>
                             </li>
-                            <li class="menu-row" data-search="задание 27 клише шаблоны">
+                            <li class="menu-row" data-search="задание 27 клише шаблоны" style="display: flex;">
                                 <a class="menu-main-link" data-target="zadanie27-cliches">
                                     <span class="menu-main-title">└ Клише и шаблоны</span>
                                 </a>
@@ -28028,6 +28074,7 @@ function save(){window.open('https://github.com/igormamaev2002-commits/ege-theor
 document.addEventListener('keydown',e=>{if(e.ctrlKey&&e.shiftKey&&e.code==='KeyE'){e.preventDefault();if(!panel)openLogin();}if(e.key==='Escape')closeLogin();if(editing&&(e.ctrlKey||e.metaKey)&&e.code==='KeyS'){e.preventDefault();save();}});window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
 })();
 </script>
+
 
 
 
