@@ -1657,14 +1657,14 @@ body.ee-editing .theory-content:not(#main) .container[contenteditable=true]{outl
                                 <a class="menu-prac-btn" data-target="zadanie12-practice" title="Практика к заданию 12">✍️ Прак.</a>
                             </li>
                             <li class="menu-row" data-search="задание 13 правописание не и ни">
-                                <a class="menu-main-link active" data-target="zadanie13" title="Задание 13. Правописание НЕ и НИ">
+                                <a class="menu-main-link" data-target="zadanie13" title="Задание 13. Правописание НЕ и НИ">
                                     <span class="menu-main-title">Задание 13</span>
                                     <span class="menu-main-sub">Правописание НЕ и НИ</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie13-practice" title="Практика к заданию 13">✍️ Прак.</a>
                             </li>
                             <li class="menu-row" data-search="задание 14 слитное, раздельное, дефисное написание слов">
-                                <a class="menu-main-link" data-target="zadanie14" title="Задание 14. Слитное, раздельное, дефисное написание слов">
+                                <a class="menu-main-link active" data-target="zadanie14" title="Задание 14. Слитное, раздельное, дефисное написание слов">
                                     <span class="menu-main-title">Задание 14</span>
                                     <span class="menu-main-sub">Слитное, раздельное, дефисное написание слов</span>
                                 </a>
@@ -13037,7 +13037,7 @@ body.ee-editing .theory-content:not(#main) .container[contenteditable=true]{outl
                 <div style="background: var(--i-bg-fff7e6); padding: 14px 18px; border-radius: 10px; border: 1px solid var(--i-bd-f5e6c8);">
                     <h4 style="margin: 0 0 6px 0; color: var(--i-text-b45a1c);">🔸 Раздельно</h4>
                     <ul class="u-92">
-                        <li><strong>Приставка на согласную + слово на гласную:</strong> <em>в охапку, без оглядки, в упор, в обтяжку, без удержу, в отметку</em></li>
+                        <li><strong>Предлог на согласную + слово на гласную:</strong> <em>в охапку, без оглядки, в упор, в обтяжку, без удержу, в отметку</em></li>
                         <li><strong>На -АХ (состояние, место):</strong> <em>в сердцах, в головах, в потёмках</em> (Кроме: <em>впотьмах, второпях</em>)</li>
                         <li><strong>Запомнить:</strong> <em>до смерти, до упаду, на лету, с налёту, с лету, на ходу, с размаху, с разбегу, на миг (НО: вмиг), на скаку, на глазок, под силу, по двое, по трое, за границу, за границей, под мышкой</em></li>
                     </ul>
@@ -28074,6 +28074,7 @@ function save(){window.open('https://github.com/igormamaev2002-commits/ege-theor
 document.addEventListener('keydown',e=>{if(e.ctrlKey&&e.shiftKey&&e.code==='KeyE'){e.preventDefault();if(!panel)openLogin();}if(e.key==='Escape')closeLogin();if(editing&&(e.ctrlKey||e.metaKey)&&e.code==='KeyS'){e.preventDefault();save();}});window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
 })();
 </script>
+
 
 
 
