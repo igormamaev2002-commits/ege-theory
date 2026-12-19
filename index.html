@@ -1664,14 +1664,14 @@ body.ee-editing .theory-content:not(#main) .container[contenteditable=true]{outl
                                 <a class="menu-prac-btn" data-target="zadanie13-practice" title="Практика к заданию 13">✍️ Прак.</a>
                             </li>
                             <li class="menu-row" data-search="задание 14 слитное, раздельное, дефисное написание слов">
-                                <a class="menu-main-link active" data-target="zadanie14" title="Задание 14. Слитное, раздельное, дефисное написание слов">
+                                <a class="menu-main-link" data-target="zadanie14" title="Задание 14. Слитное, раздельное, дефисное написание слов">
                                     <span class="menu-main-title">Задание 14</span>
                                     <span class="menu-main-sub">Слитное, раздельное, дефисное написание слов</span>
                                 </a>
                                 <a class="menu-prac-btn" data-target="zadanie14-practice" title="Практика к заданию 14">✍️ Прак.</a>
                             </li>
                             <li class="menu-row" data-search="задание 15 правописание -н- и -нн- в суффиксах">
-                                <a class="menu-main-link" data-target="zadanie15" title="Задание 15. Правописание -Н- и -НН- в суффиксах">
+                                <a class="menu-main-link active" data-target="zadanie15" title="Задание 15. Правописание -Н- и -НН- в суффиксах">
                                     <span class="menu-main-title">Задание 15</span>
                                     <span class="menu-main-sub">Правописание -Н- и -НН- в суффиксах</span>
                                 </a>
@@ -13795,7 +13795,7 @@ body.ee-editing .theory-content:not(#main) .container[contenteditable=true]{outl
                     <li class="u-12"><strong>В составе сложного слова написание отглагольного прилагательного также не меняется:</strong>
                         <ul class="u-35">
                             <li><em>гладкокраше<u>н</u>ый, златотка<u>н</u>ый, малоноше<u>н</u>ый, свежемороже<u>н</u>ый</em> – если нет приставок и зависимых слов.</li>
-                            <li><em>гладк<strong>о</strong>краше<u>нн</u>ый, свеж<strong>е</strong>замороже<u>нн</u>ый</em> – если есть приставки (за- и др.) → <strong>НН</strong>.</li>
+                            <li><em>свеж<strong>е</strong>замороже<u>нн</u>ый</em> – если есть приставки (за- и др.) → <strong>НН</strong>.</li>
                         </ul>
                     </li>
                 </ul>
@@ -28074,6 +28074,7 @@ function save(){window.open('https://github.com/igormamaev2002-commits/ege-theor
 document.addEventListener('keydown',e=>{if(e.ctrlKey&&e.shiftKey&&e.code==='KeyE'){e.preventDefault();if(!panel)openLogin();}if(e.key==='Escape')closeLogin();if(editing&&(e.ctrlKey||e.metaKey)&&e.code==='KeyS'){e.preventDefault();save();}});window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
 })();
 </script>
+
 
 
 
